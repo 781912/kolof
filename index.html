@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koło Fortuny</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="start-screen">
+    <h1>Koło Fortuny</h1>
+    <input type="text" id="nickname" placeholder="Podaj swój nick">
+    <button id="start-btn">Start</button>
+  </div>
+
+  <div id="game" style="display:none;">
+    <canvas id="wheel"></canvas>
+    <button id="spin">Zakręć</button>
+    <p id="result"></p>
+  </div>
+
+  <div id="choice" style="display:none;">
+    <p id="choice-text"></p>
+    <button id="take"></button>
+    <button id="continue">Gram dalej</button>
+  </div>
+
+  <div id="end" style="display:none;">
+    <p id="final-text"></p>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
