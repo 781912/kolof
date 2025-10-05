@@ -1,26 +1,46 @@
 body {
-  font-family: Arial, sans-serif;
-  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ffb347, #ffcc33);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
   margin: 0;
-  padding: 0;
 }
 
-#start-screen, #game, #choice, #end {
-  max-width: 500px;
-  margin: 0 auto;
-  padding: 10px;
+.container {
+  text-align: center;
 }
 
-input, button {
-  font-size: 1.2rem;
-  padding: 10px;
-  margin: 5px;
+h1 {
+  color: #333;
+}
+
+#spin, #start-btn, #take, #continue {
+  margin-top: 20px;
+  padding: 10px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background-color: #ff6f61;
+  color: white;
   cursor: pointer;
+  transition: 0.3s;
 }
 
-canvas {
-  width: 90vw;
-  max-width: 400px;
-  height: auto;
-  margin-bottom: 10px;
+#spin:hover, #start-btn:hover, #take:hover, #continue:hover {
+  background-color: #e85d50;
+}
+
+#result, #choice-text {
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
 }
